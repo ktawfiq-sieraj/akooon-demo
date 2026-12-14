@@ -1,14 +1,10 @@
 # Akooon demo (standalone copy)
 
-```
-npm start
-```
+Static site served from `docs/` (GitHub Pages). Run locally with `npm start`, then open http://localhost:4600.
 
-Then open http://localhost:4600. Needs Node 20.11+, no dependencies.
+- `docs/`: the built frontend (compiled bundle only, the React source is not included).
+- `docs/data/`: seed data, one JSON file per entity.
+- `docs/store.js`: replaces the data API. Edits are kept in each visitor's browser
+  (localStorage); clear the site data to reset.
 
-- `public/`: the built frontend (compiled bundle only, the React source is not included).
-- `server.mjs`: small replacement for the data API the demo used.
-- `data/`: one JSON file per entity. Edits made in the app are saved here.
-
-Fonts load from Google Fonts. The server has no authentication, so it listens on
-127.0.0.1 only; set `HOST` to expose it on a network at your own risk.
+Fonts load from Google Fonts. There is no login, and everything here is public once published.

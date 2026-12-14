@@ -1,7 +1,5 @@
 {
   "name": "akooon-demo",
   "private": true,
-  "type": "module",
-  "engines": { "node": ">=20.11" },
-  "scripts": { "start": "node server.mjs" }
+  "scripts": { "start": "npx --yes serve docs -l 4600" }
 }
