@@ -1,0 +1,7 @@
+{
+  "name": "akooon-demo",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.11" },
+  "scripts": { "start": "node server.mjs" }
+}
